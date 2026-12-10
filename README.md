@@ -1,16 +1,16 @@
-===================================================================
-APLIKASI MANAJEMEN KEUANGAN DAN AKTIVITAS PERKULIAHAN MAHASISWA
-Proyek Mata Kuliah Dasar-Dasar Pemrograman (DDP)
-===================================================================
+---
+# APLIKASI MANAJEMEN KEUANGAN DAN AKTIVITAS PERKULIAHAN MAHASISWA
+### Proyek Mata Kuliah Dasar-Dasar Pemrograman (DDP)
+---
 
-CARA MENJALANKAN APLIKASI:
+### CARA MENJALANKAN APLIKASI:
 1. Pastikan Python sudah terinstall di komputer
 2. Buka terminal/command prompt di folder proyek_ddp
 3. Jalankan command: python main.py
 4. Window aplikasi akan terbuka
 
-STRUKTUR APLIKASI:
-'''
+### STRUKTUR APLIKASI:
+```
 proyek_ddp/
 ├── main.py                   (File utama untuk menjalankan aplikasi)
 ├── data/                     (Folder penyimpanan file .txt otomatis dibuat)
@@ -49,11 +49,11 @@ proyek_ddp/
     ├── tab_ipk.py
     ├── tab_study_planner.py
     └── tab_activity.py
-'''
+```
 
-FITUR-FITUR APLIKASI:
+### FITUR-FITUR APLIKASI:
 
-A. MODUL KEUANGAN
+### A. MODUL KEUANGAN
 1. Tab Transaksi
    - Tambah pemasukan dan pengeluaran
    - Filter berdasarkan kategori
@@ -80,7 +80,7 @@ A. MODUL KEUANGAN
    - Grafik bar pengeluaran per kategori
    - Bandingkan kondisi keuangan antara 2 bulan
 
-B. MODUL PERKULIAHAN
+### B. MODUL PERKULIAHAN
 6. Tab Jadwal Kuliah
    - Tambah jadwal kuliah (hari, jam, mata kuliah, dosen, ruangan, kelas)
    - Filter berdasarkan hari
@@ -135,4 +135,4 @@ CATATAN:
 - Tidak menggunakan JSON
 - Semua fitur dibuat dengan konsep Python tingkat DDP
 
-===================================================================
+---
