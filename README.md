@@ -1,4 +1,3 @@
-# Proyek-DDP1
 ===================================================================
 APLIKASI MANAJEMEN KEUANGAN DAN AKTIVITAS PERKULIAHAN MAHASISWA
 Proyek Mata Kuliah Dasar-Dasar Pemrograman (DDP)
