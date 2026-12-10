@@ -10,6 +10,7 @@ CARA MENJALANKAN APLIKASI:
 4. Window aplikasi akan terbuka
 
 STRUKTUR APLIKASI:
+'''
 proyek_ddp/
 ├── main.py                   (File utama untuk menjalankan aplikasi)
 ├── data/                     (Folder penyimpanan file .txt otomatis dibuat)
@@ -48,6 +49,7 @@ proyek_ddp/
     ├── tab_ipk.py
     ├── tab_study_planner.py
     └── tab_activity.py
+'''
 
 FITUR-FITUR APLIKASI:
 
