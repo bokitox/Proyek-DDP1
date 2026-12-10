@@ -1,0 +1,256 @@
+===================================================================
+CONTOH DATA UNTUK TESTING
+Aplikasi Manajemen Keuangan dan Aktivitas Perkuliahan Mahasiswa
+===================================================================
+
+Jika Anda ingin testing aplikasi dengan data contoh, berikut adalah
+data yang bisa diinput manual melalui GUI atau copy file ke folder data/
+
+CARA 1: INPUT MANUAL MELALUI GUI (Rekomendasi untuk belajar)
+------------------------------------------------------------
+
+A. DATA TRANSAKSI
+   1. Pemasukan - Uang Saku
+      Tanggal: 01-12-2026
+      Jenis: Pemasukan
+      Kategori: Uang Saku
+      Nominal: 1500000
+      Catatan: Uang saku bulanan dari orang tua
+   
+   2. Pemasukan - Beasiswa
+      Tanggal: 01-12-2026
+      Jenis: Pemasukan
+      Kategori: Beasiswa
+      Nominal: 2400000
+      Catatan: Beasiswa semester ganjil
+   
+   3. Pengeluaran - Makanan
+      Tanggal: 03-12-2026
+      Jenis: Pengeluaran
+      Kategori: Makanan
+      Nominal: 45000
+      Catatan: Makan siang di kantin
+   
+   4. Pengeluaran - Transportasi
+      Tanggal: 03-12-2026
+      Jenis: Pengeluaran
+      Kategori: Transportasi
+      Nominal: 20000
+      Catatan: Ongkos angkot PP
+   
+   5. Pengeluaran - Kebutuhan Kuliah
+      Tanggal: 05-12-2026
+      Jenis: Pengeluaran
+      Kategori: Kebutuhan Kuliah
+      Nominal: 150000
+      Catatan: Beli buku referensi
+
+B. DATA UTANG PIUTANG
+   1. Utang - Belum Lunas
+      Jenis: Utang
+      Nama: Budi
+      Nominal: 50000
+      Tanggal: 02-12-2026
+   
+   2. Piutang - Belum Lunas
+      Jenis: Piutang
+      Nama: Siti
+      Nominal: 30000
+      Tanggal: 04-12-2026
+
+C. DATA JADWAL KULIAH
+   1. Senin Pagi
+      Hari: Senin
+      Jam Mulai: 08:00
+      Jam Selesai: 10:00
+      Mata Kuliah: Dasar-Dasar Pemrograman
+      Dosen: Dr. Ahmad Fauzi
+      Ruangan: Lab A301
+      Kelas: A
+   
+   2. Senin Siang
+      Hari: Senin
+      Jam Mulai: 13:00
+      Jam Selesai: 15:00
+      Mata Kuliah: Kalkulus 1
+      Dosen: Prof. Siti Nurhaliza
+      Ruangan: B102
+      Kelas: A
+   
+   3. Rabu Pagi
+      Hari: Rabu
+      Jam Mulai: 09:00
+      Jam Selesai: 11:00
+      Mata Kuliah: Fisika Dasar
+      Dosen: Dr. Bambang Sutopo
+      Ruangan: C201
+      Kelas: A
+
+D. DATA TUGAS
+   1. Tugas - Prioritas Tinggi
+      Judul: Project Akhir DDP
+      Mata Kuliah: Dasar-Dasar Pemrograman
+      Jenis: Proyek Kelompok
+      Deadline: 20-12-2026
+      Prioritas: Tinggi
+   
+   2. Tugas - Prioritas Sedang
+      Judul: Laporan Praktikum Fisika
+      Mata Kuliah: Fisika Dasar
+      Jenis: Tugas
+      Deadline: 15-12-2026
+      Prioritas: Sedang
+   
+   3. Ujian - Prioritas Tinggi
+      Judul: UTS Kalkulus
+      Mata Kuliah: Kalkulus 1
+      Jenis: Ujian
+      Deadline: 18-12-2026
+      Prioritas: Tinggi
+
+E. DATA STUDY PLANNER
+   1. Rencana Belajar DDP
+      Tanggal: 10-12-2026
+      Mata Kuliah: Dasar-Dasar Pemrograman
+      Materi: Tkinter GUI dan File Handling
+      Target Durasi: 3 jam
+      Prioritas: Tinggi
+   
+   2. Rencana Belajar Kalkulus
+      Tanggal: 11-12-2026
+      Mata Kuliah: Kalkulus 1
+      Materi: Integral dan Turunan
+      Target Durasi: 2 jam
+      Prioritas: Sedang
+
+F. DATA ACTIVITY
+   1. Organisasi
+      Kategori: Organisasi
+      Nama Kegiatan: Rapat Himpunan
+      Tanggal: 12-12-2026
+      Waktu: 16:00-18:00
+      Lokasi: Ruang Himpunan
+   
+   2. Olahraga
+      Kategori: Olahraga
+      Nama Kegiatan: Futsal Bersama Teman
+      Tanggal: 14-12-2026
+      Waktu: 15:00-17:00
+      Lokasi: Lapangan Kampus
+
+CARA 2: COPY FILE KE FOLDER DATA (Untuk Testing Cepat)
+--------------------------------------------------------
+
+Jika ingin testing cepat, buat file berikut di folder data/:
+
+File: transaksi.txt
+-------------------
+TRX12345|01-12-2026|Pemasukan|Uang Saku|1500000.0|Uang saku bulanan
+TRX23456|01-12-2026|Pemasukan|Beasiswa|2400000.0|Beasiswa semester
+TRX34567|03-12-2026|Pengeluaran|Makanan|45000.0|Makan siang
+TRX45678|03-12-2026|Pengeluaran|Transportasi|20000.0|Ongkos PP
+TRX56789|05-12-2026|Pengeluaran|Kebutuhan Kuliah|150000.0|Beli buku
+
+File: utang_piutang.txt
+-----------------------
+UP12345|Utang|Budi|50000.0|02-12-2026|Belum Lunas
+UP23456|Piutang|Siti|30000.0|04-12-2026|Belum Lunas
+
+File: jadwal.txt
+----------------
+JDW12345|Senin|08:00|10:00|Dasar-Dasar Pemrograman|Dr. Ahmad Fauzi|Lab A301|A
+JDW23456|Senin|13:00|15:00|Kalkulus 1|Prof. Siti Nurhaliza|B102|A
+JDW34567|Rabu|09:00|11:00|Fisika Dasar|Dr. Bambang Sutopo|C201|A
+
+File: tugas.txt
+---------------
+TSK12345|Project Akhir DDP|Dasar-Dasar Pemrograman|Proyek Kelompok|20-12-2026|Tinggi|Belum Selesai
+TSK23456|Laporan Praktikum Fisika|Fisika Dasar|Tugas|15-12-2026|Sedang|Belum Selesai
+TSK34567|UTS Kalkulus|Kalkulus 1|Ujian|18-12-2026|Tinggi|Belum Selesai
+
+File: rencana_belajar.txt
+-------------------------
+RNC12345|10-12-2026|Dasar-Dasar Pemrograman|Tkinter GUI dan File Handling|3 jam|Tinggi|Belum Selesai
+RNC23456|11-12-2026|Kalkulus 1|Integral dan Turunan|2 jam|Sedang|Belum Selesai
+
+File: aktivitas.txt
+-------------------
+AKT12345|Organisasi|Rapat Himpunan|12-12-2026|16:00-18:00|Ruang Himpunan|Belum Selesai
+AKT23456|Olahraga|Futsal Bersama Teman|14-12-2026|15:00-17:00|Lapangan Kampus|Belum Selesai
+
+SKENARIO TESTING
+----------------
+
+1. TEST FITUR TRANSAKSI
+   - Buka tab Transaksi
+   - Tambah beberapa transaksi pemasukan dan pengeluaran
+   - Cek apakah saldo dihitung dengan benar
+   - Test filter kategori
+   - Hapus satu transaksi, cek apakah saldo update
+
+2. TEST FITUR SPLIT BILL
+   - Buka tab Split Bill
+   - Mode Bagi Rata: Input Rp 150.000 untuk 5 orang
+     Hasil: Rp 30.000 per orang
+   - Mode Bagi Custom:
+     * Andi: Rp 50.000
+     * Budi: Rp 30.000
+     * Cici: Rp 40.000
+     * Pajak: Rp 15.000
+     Hasil: Masing-masing + Rp 5.000 (pajak dibagi 3)
+
+3. TEST FITUR DAILY LIMIT
+   - Pastikan sudah ada data transaksi
+   - Buka tab Daily Limit
+   - Pilih mode otomatis
+   - Klik hitung
+   - Cek apakah batas harian masuk akal dengan saldo dan sisa hari
+
+4. TEST FITUR RINGKASAN
+   - Buka tab Ringkasan Bulanan
+   - Isi bulan: 12-2026
+   - Klik Tampilkan Ringkasan
+   - Cek total pemasukan, pengeluaran, saldo
+   - Test bandingkan dua bulan (misalnya 11-2026 vs 12-2026)
+
+5. TEST FITUR IPK
+   - Buka tab Kalkulator IPK
+   - Hitung IP Semester:
+     * DDP: 4 SKS, A
+     * Kalkulus: 4 SKS, B+
+     * Fisika: 3 SKS, B
+     Hasil IP: sekitar 3.5-3.6
+   - Simulasi IPK:
+     * IPK lama: 3.00
+     * SKS lama: 40
+     * Tambah mata kuliah baru dengan nilai A
+     Hasil: IPK naik
+
+6. TEST FITUR TUGAS
+   - Buka tab Tugas & Deadline
+   - Tambah beberapa tugas dengan prioritas berbeda
+   - Centang "Urutkan berdasarkan Prioritas"
+   - Cek apakah tugas Tinggi di atas
+   - Tandai satu tugas selesai
+   - Filter status "Selesai"
+
+7. TEST VALIDASI ERROR
+   - Coba input nominal kosong -> harus muncul warning
+   - Coba input huruf di field nominal -> harus error
+   - Coba input nominal 0 atau negatif -> harus warning
+   - Coba hapus tanpa pilih item -> harus warning
+
+HASIL YANG DIHARAPKAN
+----------------------
+
+Semua fitur:
+[X] Dapat menambah data
+[X] Data tersimpan ke file .txt
+[X] Dapat menampilkan data di tabel
+[X] Dapat memfilter data
+[X] Dapat menghapus data
+[X] Validasi input bekerja
+[X] Tidak ada crash/error
+[X] Data persisten (tetap ada setelah restart aplikasi)
+
+===================================================================

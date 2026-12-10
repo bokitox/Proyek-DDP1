@@ -1,0 +1,143 @@
+===================================================================
+CHANGELOG
+Aplikasi Manajemen Keuangan dan Aktivitas Perkuliahan Mahasiswa
+===================================================================
+
+VERSION 1.0.0 (07 Desember 2026)
+---------------------------------
+
+INITIAL RELEASE - Semua fitur lengkap dan berfungsi
+
+FITUR KEUANGAN:
+[+] Pencatatan Pemasukan & Pengeluaran
+    - Tambah transaksi dengan kategori lengkap
+    - Filter berdasarkan kategori
+    - Hapus transaksi
+    - Hitung saldo otomatis
+    - Tampilan total pemasukan, pengeluaran, saldo
+
+[+] Manajemen Utang & Piutang
+    - Catat utang dan piutang
+    - Tandai status lunas
+    - Hapus data
+    - Hitung total utang dan piutang belum lunas
+
+[+] Kalkulator Split Bill
+    - Mode Bagi Rata (input total dan jumlah orang)
+    - Mode Bagi per Orang (custom dengan pajak/ongkir)
+    - Rincian detail per orang
+
+[+] Daily Spending Limit
+    - Hitung batas pengeluaran harian
+    - Mode otomatis dari saldo transaksi
+    - Mode manual input saldo
+    - Berdasarkan sisa hari bulan berjalan
+
+[+] Ringkasan Keuangan Bulanan
+    - Laporan per bulan
+    - Kategori pengeluaran terbesar
+    - Grafik bar sederhana dengan Canvas
+    - Perbandingan 2 bulan
+    - Analisis pemasukan dan pengeluaran
+
+FITUR PERKULIAHAN:
+[+] Jadwal Kuliah
+    - Tambah jadwal lengkap (hari, jam, dosen, ruangan)
+    - Filter per hari
+    - Hapus jadwal
+    - Tampilan mingguan
+
+[+] Task & Deadline Tracker
+    - Catat tugas, proyek, kuis, ujian
+    - Prioritas 3 level (Tinggi/Sedang/Rendah)
+    - Filter status
+    - Urutkan berdasarkan prioritas
+    - Tandai selesai
+
+[+] Kalkulator IPK & Simulasi Nilai
+    - Hitung IP Semester
+    - Simulasi IPK dengan semester baru
+    - Konversi nilai huruf otomatis (A-E)
+    - Prediksi IPK baru
+
+[+] Study Planner
+    - Rencana belajar harian
+    - Target durasi dan prioritas
+    - Filter status
+    - Tandai selesai
+
+[+] Activity Planner
+    - Catat aktivitas non-kuliah
+    - 5 kategori aktivitas
+    - Filter kategori dan status
+    - Tandai selesai
+
+TECHNICAL IMPROVEMENTS:
+[+] Arsitektur modular (36 file terpisah)
+[+] OOP untuk semua model data
+[+] Validasi input lengkap dan ketat
+[+] Exception handling di semua operasi file
+[+] Auto-create folder data jika belum ada
+[+] Data persistence dengan file .txt
+[+] Karakter pipe otomatis diganti untuk hindari corrupt data
+[+] ID unik dengan random generator
+[+] GUI responsif dengan Tkinter
+[+] Tabel dengan scrollbar
+[+] Konfirmasi sebelum hapus data
+[+] Default value untuk field input
+[+] Real-time refresh setelah perubahan
+
+DOKUMENTASI:
+[+] README.txt - Panduan awal
+[+] PANDUAN_LENGKAP.txt - Tutorial detail
+[+] DOKUMENTASI_TEKNIS.txt - Dokumentasi developer
+[+] CONTOH_DATA_TESTING.txt - Data testing
+[+] RINGKASAN_PROYEK.txt - Overview proyek
+[+] CHANGELOG.txt - File ini
+
+KONSEP PYTHON DIGUNAKAN:
+[+] Variabel dan tipe data (int, float, str, bool)
+[+] Kontrol alur (if-elif-else, for loop)
+[+] String manipulation (split, strip, replace, f-string)
+[+] File handling (open, read, write, with statement)
+[+] Exception handling (try-except-finally)
+[+] Function (parameter, return, default value)
+[+] List (append, iteration, filtering)
+[+] Tuple (multiple return, unpacking)
+[+] Dictionary (key-value, iteration)
+[+] OOP (class, __init__, attributes, methods)
+[+] Module random (random.randint)
+[+] Module datetime (now, strftime, arithmetic)
+[+] Module os (path operations)
+[+] Tkinter GUI (semua widget dasar)
+
+DEPENDENCIES:
+- Python 3.x (built-in libraries only)
+- Tkinter (included in Python standard)
+- No external packages required
+
+KNOWN LIMITATIONS:
+- Format tanggal harus DD-MM-YYYY (tidak ada date picker)
+- Validasi tanggal sederhana (tidak cek tanggal valid/tidak)
+- Grafik menggunakan Canvas sederhana (tidak ada matplotlib)
+- Single user (tidak ada login/multi-user)
+- Data disimpan lokal (tidak ada cloud sync)
+
+FUTURE IMPROVEMENTS (Optional):
+- Export data ke CSV
+- Print/PDF report
+- Reminder untuk deadline
+- Dark mode theme
+- Backup otomatis
+- Import data dari file lain
+
+===================================================================
+
+CATATAN PENTING:
+- Aplikasi ini dibuat untuk memenuhi tugas mata kuliah DDP
+- Hanya menggunakan konsep Python yang sudah dipelajari di kelas
+- Tidak menggunakan library eksternal atau database
+- Semua kode ditulis sesuai batasan materi DDP
+- Dokumentasi lengkap tersedia untuk memudahkan pemahaman
+
+===================================================================

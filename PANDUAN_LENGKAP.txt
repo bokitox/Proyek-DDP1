@@ -1,0 +1,304 @@
+===================================================================
+PANDUAN LENGKAP PENGGUNAAN APLIKASI
+Aplikasi Manajemen Keuangan dan Aktivitas Perkuliahan Mahasiswa
+===================================================================
+
+FITUR KEUANGAN
+--------------
+
+1. TAB TRANSAKSI (Pencatatan Pemasukan & Pengeluaran)
+   Fungsi: Mencatat semua transaksi keuangan harian mahasiswa
+   
+   Cara Pakai:
+   - Isi tanggal (format DD-MM-YYYY, default hari ini)
+   - Pilih jenis: Pemasukan atau Pengeluaran
+   - Pilih kategori: Uang Saku, Beasiswa, Makanan, Transportasi, Kebutuhan Kuliah, Hiburan, Lainnya
+   - Masukkan nominal (harus angka, lebih dari 0)
+   - Isi catatan (opsional)
+   - Klik "Tambah Transaksi"
+   
+   Fitur Filter:
+   - Pilih kategori dari dropdown filter
+   - Klik "Filter" untuk melihat transaksi sesuai kategori
+   
+   Fitur Hapus:
+   - Klik baris transaksi yang ingin dihapus
+   - Klik "Hapus Transaksi Terpilih"
+   - Konfirmasi hapus
+   
+   Info Ditampilkan:
+   - Total Pemasukan (semua pemasukan yang tercatat)
+   - Total Pengeluaran (semua pengeluaran yang tercatat)
+   - Saldo (Pemasukan - Pengeluaran)
+
+2. TAB UTANG & PIUTANG
+   Fungsi: Mengelola catatan utang (uang dipinjam) dan piutang (uang dipinjamkan)
+   
+   Cara Pakai:
+   - Pilih jenis: Utang atau Piutang
+   - Isi nama orang (pihak yang terlibat)
+   - Masukkan nominal (harus angka, lebih dari 0)
+   - Isi tanggal (format DD-MM-YYYY)
+   - Klik "Tambah Data"
+   
+   Fitur Tandai Lunas:
+   - Klik baris data yang ingin diubah statusnya
+   - Klik "Tandai Lunas"
+   - Status berubah dari "Belum Lunas" menjadi "Lunas"
+   
+   Fitur Hapus:
+   - Klik baris data yang ingin dihapus
+   - Klik "Hapus Data Terpilih"
+   
+   Info Ditampilkan:
+   - Total Utang Belum Lunas (kewajiban yang harus dibayar)
+   - Total Piutang Belum Lunas (uang yang harus ditagih)
+
+3. TAB SPLIT BILL (Kalkulator Pembagian Tagihan)
+   Fungsi: Menghitung pembagian tagihan saat makan bareng atau belanja bersama
+   
+   Mode 1: Bagi Rata
+   - Masukkan total tagihan
+   - Masukkan jumlah orang
+   - Klik "Hitung"
+   - Hasil: nominal yang harus dibayar per orang (sama rata)
+   
+   Mode 2: Bagi per Orang (Custom)
+   - Masukkan nama teman
+   - Masukkan nominal belanja orang tersebut
+   - Klik "Tambah ke Daftar"
+   - Ulangi untuk setiap orang
+   - Isi pajak/ongkir jika ada (dibagi rata ke semua orang)
+   - Klik "Hitung Split Bill"
+   - Hasil: rincian tagihan per orang (belanja + bagian pajak/ongkir)
+   - Klik "Reset" untuk mengulang dari awal
+
+4. TAB DAILY LIMIT (Batas Pengeluaran Harian)
+   Fungsi: Menghitung batas maksimal pengeluaran per hari agar uang tidak habis sebelum akhir bulan
+   
+   Cara Pakai:
+   Mode Otomatis (Rekomendasi):
+   - Pilih "Gunakan Saldo Otomatis dari Transaksi"
+   - Klik "Hitung Batas Harian"
+   - Aplikasi akan mengambil saldo dari data transaksi
+   
+   Mode Manual:
+   - Pilih "Masukkan Saldo Manual"
+   - Isi saldo yang dimiliki saat ini
+   - Klik "Hitung Batas Harian"
+   
+   Rumus: Batas Harian = Saldo / Sisa Hari dalam Bulan
+   
+   Contoh:
+   - Saldo Rp 900.000, sisa 15 hari
+   - Batas harian = Rp 60.000 per hari
+   - Artinya: jangan belanja lebih dari Rp 60.000 per hari
+
+5. TAB RINGKASAN BULANAN
+   Fungsi: Melihat laporan keuangan per bulan dan membandingkan kondisi keuangan antar bulan
+   
+   Ringkasan Per Bulan:
+   - Isi bulan-tahun (format MM-YYYY, contoh: 12-2026)
+   - Klik "Tampilkan Ringkasan"
+   - Lihat:
+     * Total Pemasukan bulan tersebut
+     * Total Pengeluaran bulan tersebut
+     * Saldo (hijau jika surplus, merah jika minus)
+     * Kategori pengeluaran terbesar
+     * Grafik bar pengeluaran per kategori (visualisasi sederhana)
+   
+   Bandingkan Dua Bulan:
+   - Isi bulan 1 (MM-YYYY)
+   - Isi bulan 2 (MM-YYYY)
+   - Klik "Bandingkan"
+   - Lihat perbandingan lengkap:
+     * Pemasukan, pengeluaran, saldo kedua bulan
+     * Selisih antar bulan
+   
+   Manfaat: 
+   - Evaluasi kebiasaan pengeluaran
+   - Lihat kategori yang paling boros
+   - Rencanakan penghematan bulan depan
+
+FITUR PERKULIAHAN
+-----------------
+
+6. TAB JADWAL KULIAH
+   Fungsi: Menyimpan jadwal kuliah mingguan
+   
+   Cara Pakai:
+   - Pilih hari (Senin sampai Sabtu)
+   - Isi jam mulai (contoh: 08:00)
+   - Isi jam selesai (contoh: 10:00)
+   - Isi mata kuliah
+   - Isi nama dosen
+   - Isi ruangan/lokasi
+   - Isi kelas
+   - Klik "Tambah Jadwal"
+   
+   Fitur Filter:
+   - Pilih hari tertentu untuk melihat jadwal hari itu saja
+   - Pilih "Semua" untuk melihat jadwal lengkap
+   
+   Fitur Hapus:
+   - Klik baris jadwal yang ingin dihapus
+   - Klik "Hapus Jadwal Terpilih"
+   
+   Tips: Gunakan untuk tidak lupa jadwal kuliah dan menghindari bentrok
+
+7. TAB TUGAS & DEADLINE (Task & Deadline Tracker)
+   Fungsi: Mencatat semua tugas kuliah, proyek, kuis, dan ujian beserta deadline
+   
+   Cara Pakai:
+   - Isi judul tugas
+   - Isi mata kuliah
+   - Pilih jenis: Tugas, Proyek Kelompok, Kuis, Ujian, Lainnya
+   - Isi deadline (format DD-MM-YYYY)
+   - Pilih prioritas: Tinggi, Sedang, Rendah
+   - Klik "Tambah Tugas"
+   
+   Fitur Filter Status:
+   - Pilih "Belum Selesai" untuk lihat tugas yang masih pending
+   - Pilih "Selesai" untuk lihat tugas yang sudah selesai
+   - Pilih "Semua" untuk lihat semua tugas
+   
+   Fitur Urutkan:
+   - Centang "Urutkan berdasarkan Prioritas"
+   - Tugas prioritas Tinggi muncul di atas, lalu Sedang, lalu Rendah
+   
+   Fitur Tandai Selesai:
+   - Klik baris tugas yang sudah dikerjakan
+   - Klik "Tandai Selesai"
+   
+   Fitur Hapus:
+   - Klik baris tugas yang ingin dihapus
+   - Klik "Hapus Tugas Terpilih"
+   
+   Manfaat: Tidak ada deadline yang terlewat, bisa prioritaskan tugas penting
+
+8. TAB KALKULATOR IPK
+   Fungsi: Menghitung IP semester dan simulasi prediksi IPK baru
+   
+   Tab 1: Hitung IP Semester
+   - Isi nama mata kuliah
+   - Isi jumlah SKS (harus angka bulat, lebih dari 0)
+   - Pilih nilai huruf (A, A-, B+, B, B-, C+, C, D, E)
+   - Klik "Tambah Mata Kuliah"
+   - Ulangi untuk semua mata kuliah semester ini
+   - Klik "Hitung IP" untuk melihat IP Semester
+   - Klik "Reset" untuk mengulang
+   
+   Konversi Nilai:
+   A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7
+   C+ = 2.3, C = 2.0, D = 1.0, E = 0.0
+   
+   Tab 2: Simulasi IPK
+   - Isi IPK saat ini (contoh: 3.25)
+   - Isi total SKS yang sudah ditempuh (contoh: 48)
+   - Tambahkan mata kuliah rencana semester depan (nama, SKS, nilai target)
+   - Klik "Simulasi IPK"
+   - Lihat prediksi IPK baru jika nilai target tercapai
+   
+   Manfaat:
+   - Tahu IPK semester ini
+   - Rencanakan target nilai semester depan
+   - Cek apakah bisa mencapai IPK tertentu
+
+9. TAB STUDY PLANNER (Perencana Belajar)
+   Fungsi: Mengatur jadwal belajar harian/mingguan
+   
+   Cara Pakai:
+   - Isi tanggal rencana belajar (DD-MM-YYYY)
+   - Isi mata kuliah yang akan dipelajari
+   - Isi materi yang akan dipelajari
+   - Isi target durasi (contoh: 2 jam, 90 menit)
+   - Pilih prioritas: Tinggi, Sedang, Rendah
+   - Klik "Tambah Rencana"
+   
+   Fitur Filter:
+   - Filter berdasarkan status (Belum Selesai / Selesai)
+   
+   Fitur Tandai Selesai:
+   - Klik rencana yang sudah selesai dipelajari
+   - Klik "Tandai Selesai"
+   
+   Fitur Hapus:
+   - Klik rencana yang ingin dihapus
+   - Klik "Hapus Rencana Terpilih"
+   
+   Manfaat: Belajar lebih terstruktur, tidak asal-asalan
+
+10. TAB ACTIVITY PLANNER (Perencana Aktivitas)
+    Fungsi: Mencatat aktivitas di luar perkuliahan
+    
+    Cara Pakai:
+    - Pilih kategori: Organisasi, Kepanitiaan, Pribadi, Olahraga, Lainnya
+    - Isi nama kegiatan
+    - Isi tanggal (DD-MM-YYYY)
+    - Isi waktu (contoh: 14:00-16:00)
+    - Isi lokasi
+    - Klik "Tambah Aktivitas"
+    
+    Fitur Filter:
+    - Filter berdasarkan Kategori: lihat aktivitas per jenis
+    - Filter berdasarkan Status: lihat yang belum/sudah selesai
+    
+    Fitur Tandai Selesai:
+    - Klik aktivitas yang sudah dilaksanakan
+    - Klik "Tandai Selesai"
+    
+    Fitur Hapus:
+    - Klik aktivitas yang ingin dihapus
+    - Klik "Hapus Aktivitas Terpilih"
+    
+    Manfaat: 
+    - Kelola waktu antara kuliah dan organisasi
+    - Tidak bentrok jadwal
+    - Hidup lebih seimbang
+
+TIPS PENGGUNAAN
+----------------
+
+1. Rutin Update Data
+   - Catat transaksi setiap hari agar data akurat
+   - Update status tugas dan aktivitas secara berkala
+
+2. Manfaatkan Filter
+   - Gunakan filter untuk fokus pada data yang relevan
+   - Contoh: filter tugas "Belum Selesai" prioritas "Tinggi"
+
+3. Cek Ringkasan Rutin
+   - Cek Daily Limit setiap awal hari
+   - Cek Ringkasan Bulanan setiap akhir bulan
+   - Bandingkan bulan ini dengan bulan lalu untuk evaluasi
+
+4. Backup Data
+   - Folder data/ berisi semua file .txt penyimpanan
+   - Copy folder data/ ke tempat aman sebagai backup
+   - Jika ingin pindah komputer, copy folder data/ ke komputer baru
+
+5. Format Input yang Benar
+   - Tanggal: DD-MM-YYYY (contoh: 07-12-2026)
+   - Nominal: angka saja tanpa Rp atau titik/koma (contoh: 50000)
+   - SKS: angka bulat positif (contoh: 3)
+   - IPK: desimal 0-4 (contoh: 3.50)
+
+TROUBLESHOOTING
+---------------
+
+1. Aplikasi tidak muncul setelah python main.py
+   Solusi: Cek apakah ada error di terminal, pastikan Python terinstall
+
+2. Data tidak tersimpan
+   Solusi: Cek apakah folder data/ ada, cek permission folder
+
+3. Error saat input angka
+   Solusi: Jangan pakai koma/titik pemisah ribuan, langsung angka bulat
+
+4. Nominal atau SKS tidak valid
+   Solusi: Pastikan input angka lebih dari 0, tidak negatif
+
+5. Karakter | (pipe) di input berubah jadi -
+   Ini normal: karakter | tidak boleh dipakai karena digunakan sebagai pemisah data
+
+===================================================================

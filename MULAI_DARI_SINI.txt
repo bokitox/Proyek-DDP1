@@ -1,0 +1,225 @@
+===================================================================
+MULAI DARI SINI
+Aplikasi Manajemen Keuangan dan Aktivitas Perkuliahan Mahasiswa
+===================================================================
+
+Selamat datang! Ini adalah aplikasi lengkap untuk membantu mahasiswa
+mengelola keuangan dan aktivitas perkuliahan.
+
+LANGKAH PERTAMA: JALANKAN APLIKASI
+-----------------------------------
+
+1. Pastikan Python 3 sudah terinstall di komputer Anda
+   Cek dengan command: python --version
+
+2. Buka terminal/command prompt di folder proyek_ddp
+
+3. Jalankan aplikasi dengan command:
+   python main.py
+
+4. Window aplikasi akan muncul dengan 10 tab fitur
+
+5. Mulai gunakan aplikasi!
+
+DOKUMENTASI YANG TERSEDIA
+--------------------------
+
+Kami menyediakan 6 file dokumentasi lengkap untuk membantu Anda:
+
+1. MULAI_DARI_SINI.txt (File ini)
+   >> Panduan pertama kali menggunakan aplikasi
+   >> Daftar file dokumentasi
+   >> Langkah cepat memulai
+
+2. README.txt
+   >> Informasi dasar aplikasi
+   >> Cara menjalankan
+   >> Daftar fitur
+   >> Struktur folder
+   >> Teknologi yang digunakan
+   
+   BACA JIKA: Anda baru pertama kali membuka proyek ini
+
+3. PANDUAN_LENGKAP.txt
+   >> Tutorial detail setiap fitur
+   >> Cara pakai step-by-step
+   >> Tips penggunaan optimal
+   >> Troubleshooting masalah umum
+   
+   BACA JIKA: Anda ingin tahu cara pakai setiap fitur secara detail
+
+4. DOKUMENTASI_TEKNIS.txt
+   >> Arsitektur aplikasi
+   >> Detail implementasi kode
+   >> Alur data dalam sistem
+   >> Konsep Python yang digunakan
+   >> Pattern dan best practices
+   
+   BACA JIKA: Anda ingin memahami cara kerja kode atau develop lebih lanjut
+
+5. CONTOH_DATA_TESTING.txt
+   >> Data contoh untuk testing
+   >> Skenario testing lengkap
+   >> Format file .txt
+   >> Cara input data manual atau via file
+   
+   BACA JIKA: Anda ingin testing aplikasi dengan data contoh
+
+6. RINGKASAN_PROYEK.txt
+   >> Overview lengkap proyek
+   >> Statistik proyek (jumlah file, baris kode)
+   >> Checklist fitur dan konsep
+   >> Kesimpulan proyek
+   
+   BACA JIKA: Anda ingin melihat gambaran besar proyek
+
+7. CHANGELOG.txt
+   >> Riwayat versi aplikasi
+   >> Daftar fitur per versi
+   >> Known limitations
+   >> Future improvements
+   
+   BACA JIKA: Anda ingin tahu apa saja yang ada di versi ini
+
+URUTAN MEMBACA YANG DISARANKAN
+-------------------------------
+
+Untuk Pengguna Aplikasi:
+1. MULAI_DARI_SINI.txt (File ini) ← Anda di sini
+2. README.txt (5 menit)
+3. Jalankan aplikasi (python main.py)
+4. PANDUAN_LENGKAP.txt (baca sambil coba fitur)
+
+Untuk Developer/Pembaca Kode:
+1. MULAI_DARI_SINI.txt (File ini) ← Anda di sini
+2. README.txt (overview)
+3. DOKUMENTASI_TEKNIS.txt (arsitektur & implementasi)
+4. Baca kode di folder models/, storage/, fitur_*, gui/
+5. CHANGELOG.txt (fitur dan konsep yang sudah ada)
+
+Untuk Testing/Quality Assurance:
+1. MULAI_DARI_SINI.txt (File ini) ← Anda di sini
+2. README.txt (daftar fitur)
+3. CONTOH_DATA_TESTING.txt (data dan skenario test)
+4. Jalankan aplikasi dan test semua fitur
+5. PANDUAN_LENGKAP.txt (referensi saat testing)
+
+QUICK START: 5 MENIT PERTAMA
+-----------------------------
+
+Langkah 1: Jalankan Aplikasi
+   python main.py
+
+Langkah 2: Coba Fitur Transaksi
+   - Buka tab "Transaksi"
+   - Isi form dengan data contoh
+   - Klik "Tambah Transaksi"
+   - Lihat data muncul di tabel
+
+Langkah 3: Coba Fitur Split Bill
+   - Buka tab "Split Bill"
+   - Pilih "Bagi Rata"
+   - Input: Total Rp 150.000, Jumlah 5 orang
+   - Klik "Hitung"
+   - Lihat hasil: Rp 30.000 per orang
+
+Langkah 4: Coba Fitur IPK
+   - Buka tab "Kalkulator IPK"
+   - Tab "Hitung IP Semester"
+   - Tambah mata kuliah: "DDP", SKS: 4, Nilai: A
+   - Tambah mata kuliah: "Kalkulus", SKS: 4, Nilai: B+
+   - Klik "Hitung IP"
+   - Lihat hasil IP Semester
+
+Langkah 5: Tutup dan Buka Lagi
+   - Close aplikasi
+   - Buka lagi dengan python main.py
+   - Cek tab Transaksi
+   - Data masih ada (data persistence bekerja!)
+
+STRUKTUR FOLDER RINGKAS
+------------------------
+
+proyek_ddp/
+│
+├── main.py                    ← Jalankan file ini
+│
+├── data/                      ← Data .txt tersimpan di sini
+│
+├── models/                    ← Class untuk data
+├── storage/                   ← Fungsi baca/tulis file
+├── fitur_keuangan/           ← Logika fitur keuangan
+├── fitur_perkuliahan/        ← Logika fitur perkuliahan
+└── gui/                       ← Interface tampilan
+
+10 FITUR UTAMA (Ringkas)
+-------------------------
+
+KEUANGAN:
+1. Transaksi (pemasukan & pengeluaran)
+2. Utang & Piutang
+3. Split Bill (bagi tagihan)
+4. Daily Limit (batas harian)
+5. Ringkasan Bulanan
+
+PERKULIAHAN:
+6. Jadwal Kuliah
+7. Tugas & Deadline
+8. Kalkulator IPK
+9. Study Planner
+10. Activity Planner
+
+FITUR TEKNIS PENTING
+---------------------
+
+✓ Data persisten (tidak hilang setelah close)
+✓ Validasi input ketat (tidak mudah crash)
+✓ GUI user-friendly dengan Tkinter
+✓ Modular (mudah dikembangkan)
+✓ No external dependencies (langsung jalan)
+✓ Dokumentasi lengkap
+
+BANTUAN & TROUBLESHOOTING
+--------------------------
+
+Aplikasi tidak muncul?
+→ Cek Python sudah terinstall: python --version
+→ Cek di folder yang benar: harus di folder proyek_ddp
+→ Lihat error di terminal jika ada
+
+Data tidak tersimpan?
+→ Cek folder data/ ada atau tidak
+→ Cek permission folder (read/write)
+→ Lihat PANDUAN_LENGKAP.txt bagian Troubleshooting
+
+Error saat input?
+→ Pastikan format input benar
+→ Nominal: angka saja (contoh: 50000)
+→ Tanggal: DD-MM-YYYY (contoh: 07-12-2026)
+→ Lihat PANDUAN_LENGKAP.txt bagian Tips Penggunaan
+
+Ingin tahu cara kerja kode?
+→ Baca DOKUMENTASI_TEKNIS.txt
+→ Baca komentar di setiap file .py
+→ Mulai dari models/, lalu storage/, lalu fitur_*, lalu gui/
+
+KONTAK & INFORMASI
+------------------
+
+Proyek: Aplikasi Mahasiswa (Keuangan & Perkuliahan)
+Versi: 1.0.0
+Tanggal: 07 Desember 2026
+Mata Kuliah: Dasar-Dasar Pemrograman (DDP)
+Platform: Desktop GUI (Python + Tkinter)
+Lisensi: Academic Project
+
+===================================================================
+
+SELAMAT MENGGUNAKAN APLIKASI!
+
+Jika Anda mengalami kesulitan, silakan baca dokumentasi yang sesuai.
+Semua pertanyaan umum sudah dijawab di file-file dokumentasi.
+
+Mulai dengan: python main.py
+
+===================================================================

@@ -1,0 +1,289 @@
+===================================================================
+DOKUMENTASI TEKNIS
+Aplikasi Manajemen Keuangan dan Aktivitas Perkuliahan Mahasiswa
+===================================================================
+
+ARSITEKTUR APLIKASI
+-------------------
+
+1. MODEL-VIEW-CONTROLLER PATTERN (Simplified)
+   - models/: Class OOP untuk representasi data (Model)
+   - gui/: Interface pengguna dengan Tkinter (View)
+   - fitur_*/: Logika bisnis dan operasi data (Controller)
+   - storage/: Layer akses data (Data Access Layer)
+
+2. MODULAR DESIGN
+   Setiap fitur dipisah ke file tersendiri untuk:
+   - Kemudahan maintenance
+   - Menghindari file besar yang sulit dibaca
+   - Memudahkan debugging
+   - Reusability kode
+
+DETAIL IMPLEMENTASI
+-------------------
+
+A. LAYER MODEL (models/)
+   
+   Setiap class model memiliki:
+   - __init__: Constructor untuk inisialisasi atribut
+   - ke_string(): Konversi objek ke format string untuk disimpan
+   - dari_string(): Static method untuk parsing string jadi objek
+   
+   Format penyimpanan: field1|field2|field3|...
+   Pemisah: | (pipe) karena lebih jarang dipakai dibanding koma
+   
+   Contoh: Transaksi
+   TRX12345|07-12-2026|Pengeluaran|Makanan|25000|Makan siang
+
+B. LAYER STORAGE (storage/)
+   
+   file_helper.py:
+   - buat_folder_data(): Cek dan buat folder data/ jika belum ada
+   - baca_file(nama): Baca file dan return list baris
+   - tulis_file(nama, list): Tulis list data ke file
+   - bersihkan_input(teks): Replace karakter | dengan -
+   
+   Penanganan Error:
+   - Try-except di setiap operasi file
+   - Return list kosong jika file tidak ada
+   - Return False jika gagal tulis
+   
+   simpan_keuangan.py & simpan_perkuliahan.py:
+   - Fungsi khusus untuk load dan save setiap jenis data
+   - Memanggil file_helper untuk operasi low-level
+   - Konversi antara objek dan string
+
+C. LAYER LOGIKA (fitur_keuangan/ & fitur_perkuliahan/)
+   
+   Prinsip:
+   - Satu file = satu kelompok fungsi terkait
+   - Fungsi murni tanpa side effect (kecuali save)
+   - Return value untuk digunakan di GUI
+   
+   Contoh fungsi umum:
+   - tambah_*(): Generate ID random, validasi, simpan
+   - ambil_semua_*(): Load semua data dari file
+   - filter_*(): Filter data berdasarkan kriteria
+   - hapus_*(): Filter out item tertentu lalu save
+   - hitung_*(): Kalkulasi matematis (saldo, IP, dll)
+   
+   ID Generation:
+   - Menggunakan random.randint(10000, 99999)
+   - Prefix sesuai jenis: TRX, UP, JDW, TSK, RNC, AKT
+   - Format: PREFIX + 5 digit angka
+   - Contoh: TRX45821, UP12093, TSK78451
+
+D. LAYER GUI (gui/)
+   
+   Struktur:
+   - app_window.py: Window utama dengan notebook tab
+   - tab_*.py: Masing-masing tab dengan layout dan event handler
+   
+   Pattern setiap tab:
+   1. Frame container
+   2. Judul
+   3. Form input dengan Label dan Entry/Combobox
+   4. Button untuk aksi
+   5. Tabel Treeview untuk tampilkan data
+   6. Scrollbar untuk tabel
+   7. Event handler untuk aksi (tambah, hapus, filter, dll)
+   8. refresh_tabel(): Update tampilan setelah perubahan data
+   
+   Validasi Input:
+   - Cek field kosong dengan .get().strip()
+   - Try-except untuk konversi string ke float/int
+   - Cek nilai negatif atau nol
+   - Tampilkan messagebox error/warning jika invalid
+   
+   Update Real-time:
+   - Setiap aksi (tambah, hapus, ubah) langsung refresh tabel
+   - Panggil fungsi save ke file
+   - Tidak perlu restart aplikasi
+
+ALUR DATA
+---------
+
+1. INPUT USER (GUI)
+   User isi form -> Klik button
+   
+2. VALIDASI (GUI Event Handler)
+   Cek input kosong -> Konversi tipe data -> Cek nilai valid
+   
+3. BERSIHKAN INPUT (file_helper)
+   Replace karakter | dengan -
+   
+4. PROSES LOGIKA (fitur_*)
+   Generate ID -> Buat objek -> Tambah ke list -> Save
+   
+5. SIMPAN KE FILE (storage)
+   Konversi objek ke string -> Tulis ke .txt
+   
+6. REFRESH TAMPILAN (GUI)
+   Load data terbaru -> Populate tabel -> Update label info
+
+FITUR-FITUR PYTHON YANG DIPAKAI
+--------------------------------
+
+1. OOP (Object-Oriented Programming)
+   - Class dengan __init__
+   - Instance attributes
+   - Instance methods
+   - Static methods dengan @staticmethod
+   - Inheritance konsep (meski tidak digunakan karena tidak perlu)
+
+2. Function
+   - Function dengan parameter
+   - Return value
+   - Default parameter value
+   - Multiple return values (tuple unpacking)
+
+3. Struktur Data
+   - List: untuk menyimpan koleksi objek
+   - Dictionary: untuk mapping kategori->nominal di ringkasan
+   - Tuple: untuk return multiple values
+   - String manipulation: split, strip, replace
+
+4. Control Flow
+   - if-elif-else untuk percabangan
+   - for loop untuk iterasi list
+   - while tidak digunakan karena tidak ada kasus yang cocok
+
+5. File Handling
+   - open() dengan mode r/w
+   - with statement untuk auto close
+   - read dan write text files
+   - encoding utf-8 untuk support karakter Indonesia
+
+6. Exception Handling
+   - try-except untuk tangani error
+   - Specific exceptions: ValueError, ZeroDivisionError
+   - Generic except sebagai fallback
+   - Return value default saat error
+
+7. Module random
+   - random.randint() untuk generate ID unik
+
+8. Module datetime
+   - datetime.datetime.now() untuk tanggal hari ini
+   - strftime() untuk format tanggal
+   - Kalkulasi sisa hari dalam bulan
+
+9. Tkinter GUI
+   - tk.Tk() root window
+   - tk.Frame untuk container
+   - tk.Label, tk.Entry, tk.Button untuk widget
+   - ttk.Combobox untuk dropdown
+   - ttk.Treeview untuk tabel
+   - tk.Scrollbar untuk scroll
+   - tk.Text untuk text area
+   - tk.Canvas untuk grafik sederhana
+   - messagebox untuk dialog
+   - Layout manager: pack() dan grid()
+
+VALIDASI & ERROR HANDLING
+--------------------------
+
+1. Input Kosong
+   if not field.strip():
+       messagebox.showwarning("Input Kosong", "...")
+       return
+
+2. Konversi Tipe Data
+   try:
+       nilai = float(input_str)
+   except:
+       messagebox.showerror("Error", "Harus angka")
+       return
+
+3. Nilai Negatif/Nol
+   if nilai <= 0:
+       messagebox.showwarning("Tidak Valid", "Harus > 0")
+       return
+
+4. ZeroDivisionError
+   if pembagi <= 0:
+       return 0
+   return pembilang / pembagi
+
+5. File Tidak Ada
+   if not os.path.exists(path):
+       return []
+
+6. Karakter Ilegal
+   def bersihkan_input(teks):
+       return teks.replace("|", "-")
+
+OPTIMASI & BEST PRACTICES
+--------------------------
+
+1. Separation of Concerns
+   - GUI tidak tahu struktur file
+   - Logic tidak tahu GUI
+   - Storage tidak tahu logic
+
+2. DRY (Don't Repeat Yourself)
+   - Fungsi umum di file_helper
+   - Pattern yang sama untuk semua fitur
+
+3. Single Responsibility
+   - Satu fungsi satu tugas
+   - Fungsi pendek dan mudah dipahami
+
+4. Meaningful Names
+   - Nama variabel/fungsi jelas
+   - Bahasa Indonesia untuk komentar
+
+5. Data Persistence
+   - Setiap perubahan langsung save
+   - Tidak ada data di memory saja
+
+6. User Friendly
+   - Default value untuk input
+   - Konfirmasi sebelum hapus
+   - Pesan error yang jelas
+
+TESTING CHECKLIST
+-----------------
+
+Fitur yang Harus Ditest:
+
+[X] Transaksi: Tambah, Filter, Hapus, Hitung Saldo
+[X] Utang Piutang: Tambah, Lunas, Hapus, Hitung Total
+[X] Split Bill: Bagi Rata, Bagi Custom dengan Pajak
+[X] Daily Limit: Otomatis dan Manual
+[X] Ringkasan: Per Bulan, Kategori Terbesar, Bandingkan
+[X] Jadwal: Tambah, Filter Hari, Hapus
+[X] Tugas: Tambah, Filter Status, Urutkan Prioritas, Selesai, Hapus
+[X] IPK: Hitung IP, Simulasi IPK
+[X] Study Planner: Tambah, Filter, Selesai, Hapus
+[X] Activity: Tambah, Filter Kategori/Status, Selesai, Hapus
+
+Edge Cases yang Harus Dihandle:
+
+[X] Input kosong
+[X] Input bukan angka di field angka
+[X] Nilai negatif atau nol
+[X] Pembagian dengan nol
+[X] File tidak ada (pertama kali run)
+[X] Folder data tidak ada
+[X] Karakter pipe di input
+[X] Data kosong di tabel
+[X] Tidak ada item terpilih saat hapus
+
+MAINTENANCE
+-----------
+
+Jika ingin tambah fitur baru:
+1. Buat class di models/ jika perlu data baru
+2. Buat fungsi load/save di storage/
+3. Buat fungsi logic di fitur_*/
+4. Buat tab GUI di gui/
+5. Daftarkan tab di app_window.py
+
+Jika ada bug:
+1. Cek error message di terminal
+2. Cek fungsi yang dipanggil di stack trace
+3. Tambahkan print() untuk debugging
+4. Perbaiki dan test ulang
+
+===================================================================
